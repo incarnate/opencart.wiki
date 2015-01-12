@@ -226,9 +226,9 @@ class="my_class"
 <a name="codesniffer"/>
 ### PHP CodeSniffer
 There is a [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) standard here:
-https://github.com/opencart/opencart/blob/master/tests/phpcs.xml
+https://github.com/opencart/opencart/tree/master/tests/phpcs/OpenCart
 
 You can use this with a command along the following lines if you have PHP_CodeSniffer installed:
 ```
-phpcs --standard=phpcs.xml opencart
+phpcs --standard=tests/phpcs/OpenCart upload
 ```
